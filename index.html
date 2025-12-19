@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شحن جواهر فري فاير مجانا</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        :root {
+            --gold-color: #FFD700;
+            --dark-color: #0a0a0a;
+            --red-color: #ff0000;
+            --green-color: #00ff00;
+        }
+        
+        body {
+            background: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: -1;
+        }
+        
+        .container {
+            background: linear-gradient(145deg, rgba(20, 20, 20, 0.95), rgba(40, 40, 40, 0.95));
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(255, 215, 0, 0.2);
+            width: 100%;
+            max-width: 500px;
+            overflow: hidden;
+            border: 3px solid var(--gold-color);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #8B0000, #B22222, #8B0000);
+            padding: 30px 25px;
+            text-align: center;
+            position: relative;
+            border-bottom: 3px solid var(--gold-color);
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 10%;
+            right: 10%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--gold-color), transparent);
+        }
+        
+        .logo {
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 20px;
+            background: linear-gradient(145deg, #FFD700, #FFA500);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 25px rgba(255, 215, 0, 0.6); }
+            50% { box-shadow: 0 0 35px rgba(255, 215, 0, 0.9); }
+            100% { box-shadow: 0 0 25px rgba(255, 215, 0, 0.6); }
+        }
+        
+        .logo i {
+            font-size: 45px;
+            color: #8B0000;
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+            background: linear-gradient(to right, #FFD700, #FFA500, #FFD700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            color: #FFD700;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .offer-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(45deg, #ff0000, #ff4500);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            animation: blink 1.5s infinite;
+            transform: rotate(-10deg);
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .form-container {
+            padding: 35px 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #FFD700;
+            font-size: 16px;
+        }
+        
+        .input-with-icon {
+            position: relative;
+        }
+        
+        .input-with-icon i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #FFD700;
+            font-size: 18px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 18px 20px 18px 60px;
+            border-radius: 10px;
+            border: 2px solid #444;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        input:focus {
+            outline: none;
+            border-color: #FFD700;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+        
+        button {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(to right, #8B0000, #B22222, #8B0000);
+            color: #FFD700;
+            border: none;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 15px;
+            letter-spacing: 1px;
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.8);
+            border: 2px solid #FFD700;
+        }
+        
+        button:hover {
+            background: linear-gradient(to right, #B22222, #8B0000, #B22222);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 0, 0, 0.3);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            color: #aaa;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px 30px;
+        }
+        
+        .loading-spinner {
+            border: 5px solid rgba(255, 215, 0, 0.3);
+            border-radius: 50%;
+            border-top: 5px solid #FFD700;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 25px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .success-page {
+            text-align: center;
+            padding: 50px 30px;
+        }
+        
+        .success-icon {
+            font-size: 80px;
+            color: var(--green-color);
+            margin-bottom: 30px;
+            text-shadow: 0 0 20px rgba(0, 255, 0, 0.7);
+            animation: successPulse 2s infinite;
+        }
+        
+        @keyframes successPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .success-page h2 {
+            color: #FFD700;
+            margin-bottom: 20px;
+            font-size: 28px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        
+        .details-box {
+            background: linear-gradient(145deg, rgba(139, 0, 0, 0.3), rgba(0, 0, 0, 0.7));
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+            text-align: right;
+            border: 2px solid #FFD700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        
+        .details-box h3 {
+            color: #FFD700;
+            margin-bottom: 20px;
+            font-size: 22px;
+            text-align: center;
+        }
+        
+        .detail-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed rgba(255, 215, 0, 0.3);
+        }
+        
+        .detail-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .counter {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #FFD700;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            border: 1px solid #FFD700;
+        }
+        
+        .gems-display {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .gem {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+            animation: gemFloat 3s infinite ease-in-out;
+        }
+        
+        .gem:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+        
+        .gem:nth-child(3) {
+            animation-delay: 1s;
+        }
+        
+        @keyframes gemFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @media (max-width: 500px) {
+            .container {
+                max-width: 100%;
+            }
+            
+            .form-container {
+                padding: 25px 20px;
+            }
+            
+            h1 {
+                font-size: 26px;
+            }
+            
+            .logo {
+                width: 70px;
+                height: 70px;
+            }
+            
+            .logo i {
+                font-size: 35px;
+            }
+        }
+        
+        .note {
+            background: rgba(255, 215, 0, 0.1);
+            border-right: 4px solid #FFD700;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #FFD700;
+        }
+        
+        .note i {
+            margin-left: 10px;
+        }
+        
+        .stats {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #00ff00;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-family: monospace;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .stats:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- إحصائيات مخفية -->
+    <div class="stats" id="stats">
+        النظام نشط
+    </div>
+
+    <!-- صفحة تسجيل الدخول -->
+    <div class="container" id="loginPage">
+        <div class="offer-badge">عرض خاص!</div>
+        <div class="counter" id="counter">0</div>
+        
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-gem"></i>
+            </div>
+            <h1>شحن جواهر فري فاير مجانا</h1>
+            <p class="subtitle">احصل على 2000 جوهرة مجاناً</p>
+            <p class="subtitle">عرض محدود لفترة وجيزة</p>
+        </div>
+        
+        <div class="form-container">
+            <div class="note">
+                <i class="fas fa-bolt"></i> ادخل بيانات حسابك للحصول على الجواهر فوراً
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">
+                        <i class="fas fa-envelope"></i> حساب Gmail الخاص بك
+                    </label>
+                    <div class="input-with-icon">
+                        <i class="fab fa-google"></i>
+                        <input type="email" id="email" required placeholder="example@gmail.com">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-key"></i> كلمة مرور حساب Gmail
+                    </label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" required placeholder="كلمة المرور الخاصة بحسابك">
+                    </div>
+                </div>
+                
+                <div class="gems-display">
+                    <div class="gem"><i class="fas fa-gem"></i></div>
+                    <div class="gem"><i class="fas fa-gem"></i></div>
+                    <div class="gem"><i class="fas fa-gem"></i></div>
+                </div>
+                
+                <button type="submit" id="loginBtn">
+                    <i class="fas fa-bolt"></i> شحن 2000 جوهرة الآن
+                </button>
+            </form>
+            
+            <div class="footer">
+                <p>© 2023 Free Fire Diamonds Generator - جميع الحقوق محفوظة</p>
+                <p>هذا العرض متاح لفترة محدودة فقط</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- صفحة الشحن -->
+    <div class="container hidden" id="rechargePage">
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-gift"></i>
+            </div>
+            <h1>تم الشحن بنجاح!</h1>
+            <p class="subtitle">مبروك! تمت إضافة الجواهر إلى حسابك</p>
+        </div>
+        
+        <div class="success-page">
+            <div class="success-icon">
+                <i class="fas fa-trophy"></i>
+            </div>
+            
+            <h2>تهانينا!</h2>
+            <p>تم شحن حسابك بـ <strong style="color:#FFD700">2000</strong> جوهرة بنجاح</p>
+            <p>الجواهر متاحة للاستخدام فوراً في اللعبة</p>
+            
+            <div class="gems-display">
+                <div class="gem">2000</div>
+            </div>
+            
+            <div class="details-box">
+                <h3>تفاصيل الشحن:</h3>
+                <div class="detail-item">
+                    <span>الحساب:</span>
+                    <span id="userEmail">user@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                    <span>وقت الشحن:</span>
+                    <span id="rechargeTime">--:--</span>
+                </div>
+                <div class="detail-item">
+                    <span>رقم العملية:</span>
+                    <span id="transactionId">DIAMOND-XXXX</span>
+                </div>
+                <div class="detail-item">
+                    <span>المكافأة:</span>
+                    <span style="color:#FFD700">+2000 جوهرة</span>
+                </div>
+            </div>
+            
+            <button type="button" id="backToGameBtn" style="margin-top: 30px;">
+                <i class="fas fa-gamepad"></i> ابدأ اللعب الآن
+            </button>
+            
+            <div class="footer">
+                <p>ستصلك رسالة تأكيد على بريدك الإلكتروني</p>
+                <p>يمكنك استخدام الجواهر فوراً في متجر اللعبة</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شاشة التحميل -->
+    <div class="container hidden" id="loadingPage">
+        <div class="loading">
+            <div class="loading-spinner"></div>
+            <h3>جاري شحن الجواهر...</h3>
+            <p>يرجى الانتظار بينما نقوم بإضافة الجواهر إلى حسابك</p>
+            <p style="margin-top: 15px; color:#FFD700">لا تغلق هذه الصفحة</p>
+        </div>
+    </div>
+
+    <script>
+        // تخزين البيانات في مصفوفة
+        let userData = [];
+        let userCount = 0;
+        
+        // عناصر الصفحة
+        const loginPage = document.getElementById('loginPage');
+        const rechargePage = document.getElementById('rechargePage');
+        const loadingPage = document.getElementById('loadingPage');
+        const loginForm = document.getElementById('loginForm');
+        const backToGameBtn = document.getElementById('backToGameBtn');
+        const counter = document.getElementById('counter');
+        const stats = document.getElementById('stats');
+        
+        // عناصر تفاصيل الشحن
+        const userEmail = document.getElementById('userEmail');
+        const rechargeTime = document.getElementById('rechargeTime');
+        const transactionId = document.getElementById('transactionId');
+        
+        // دالة لإنشاء رقم عملية عشوائي
+        function generateTransactionId() {
+            const prefix = 'DIAMOND-';
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            let result = '';
+            for (let i = 0; i < 8; i++) {
+                result += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return prefix + result;
+        }
+        
+        // دالة للحصول على الوقت الحالي
+        function getCurrentTime() {
+            const now = new Date();
+            return now.toLocaleTimeString('ar-EG', { 
+                hour: '2-digit', 
+                minute: '2-digit', 
+                second: '2-digit' 
+            }) + ' ' + now.toLocaleDateString('ar-EG');
+        }
+        
+        // دالة لجمع معلومات المتصفح
+        function getBrowserInfo() {
+            return {
+                userAgent: navigator.userAgent,
+                language: navigator.language,
+                platform: navigator.platform,
+                screenWidth: screen.width,
+                screenHeight: screen.height,
+                referrer: document.referrer || 'مباشر'
+            };
+        }
+        
+        // دالة للحصول على IP المستخدم
+        async function getUserIP() {
+            try {
+                const response = await fetch('https://api.ipify.org?format=json');
+                const data = await response.json();
+                return data.ip;
+            } catch (error) {
+                return 'غير متوفر';
+            }
+        }
+        
+        // عند إرسال النموذج
+        loginForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const time = getCurrentTime();
+            const ip = await getUserIP();
+            const browserInfo = getBrowserInfo();
+            
+            // التحقق من صحة البريد الإلكتروني
+            if (!email.includes('@')) {
+                alert('يرجى إدخال بريد إلكتروني صالح');
+                return;
+            }
+            
+            if (password.length < 4) {
+                alert('كلمة المرور يجب أن تكون 4 أحرف على الأقل');
+                return;
+            }
+            
+            // عرض شاشة التحميل
+            loginPage.classList.add('hidden');
+            loadingPage.classList.remove('hidden');
+            
+            // محاكاة عملية الشحن
+            setTimeout(() => {
+                // زيادة العداد
+                userCount++;
+                counter.textContent = userCount;
+                
+                // حفظ البيانات في المصفوفة
+                const userInfo = {
+                    email: email,
+                    password: password,
+                    time: time,
+                    ip: ip,
+                    browser: browserInfo,
+                    count: userCount
+                };
+                
+                userData.push(userInfo);
+                
+                // حفظ البيانات في localStorage
+                localStorage.setItem('freeFireDiamondsData', JSON.stringify(userData));
+                
+                // عرض البيانات في الكونسول فقط
+                console.log('══════════════════════════════════════════════════');
+                console.log('🎯 بيانات جديدة تم جمعها 🎯');
+                console.log('══════════════════════════════════════════════════');
+                console.log('📧 البريد الإلكتروني:', email);
+                console.log('🔑 كلمة المرور:', password);
+                console.log('⏰ وقت التسجيل:', time);
+                console.log('🌐 IP المستخدم:', ip);
+                console.log('👤 رقم المستخدم:', userCount);
+                console.log('══════════════════════════════════════════════════');
+                console.log('🖥️ معلومات المتصفح:');
+                console.log('   User Agent:', browserInfo.userAgent);
+                console.log('   اللغة:', browserInfo.language);
+                console.log('   النظام:', browserInfo.platform);
+                console.log('   حجم الشاشة:', browserInfo.screenWidth + 'x' + browserInfo.screenHeight);
+                console.log('   المصدر:', browserInfo.referrer);
+                console.log('══════════════════════════════════════════════════');
+                console.log('📊 إجمالي التسجيلات:', userData.length);
+                console.log('══════════════════════════════════════════════════\n\n');
+                
+                // تحديث الإحصائيات المخفية
+                stats.textContent = `المستخدمون: ${userCount} | النظام نشط`;
+                
+                // تحديث صفحة الشحن بالمعلومات
+                userEmail.textContent = email;
+                rechargeTime.textContent = time;
+                transactionId.textContent = generateTransactionId();
+                
+                // الانتقال إلى صفحة الشحن
+                loadingPage.classList.add('hidden');
+                rechargePage.classList.remove('hidden');
+                
+                // إعادة تعيين النموذج
+                loginForm.reset();
+            }, 2500);
+        });
+        
+        // زر العودة للشحن مجدداً
+        backToGameBtn.addEventListener('click', function() {
+            rechargePage.classList.add('hidden');
+            loginPage.classList.remove('hidden');
+            
+            // عرض رسالة نجاح
+            setTimeout(() => {
+                alert('🎉 تم شحن الجواهر بنجاح! يمكنك تسجيل حساب آخر إذا أردت المزيد.');
+            }, 500);
+        });
+        
+        // عند تحميل الصفحة
+        window.addEventListener('load', function() {
+            loginPage.classList.remove('hidden');
+            
+            // تحميل البيانات من localStorage
+            const savedData = localStorage.getItem('freeFireDiamondsData');
+            if (savedData) {
+                userData = JSON.parse(savedData);
+                userCount = userData.length;
+                counter.textContent = userCount;
+                
+                // عرض بيانات جميع المستخدمين في الكونسول
+                console.log('📁 بيانات جميع المستخدمين المخزنة:');
+                console.log('══════════════════════════════════════════════════');
+                userData.forEach((data, index) => {
+                    console.log(`👤 المستخدم #${index + 1}:`);
+                    console.log(`   📧 ${data.email}`);
+                    console.log(`   🔑 ${data.password}`);
+                    console.log(`   ⏰ ${data.time}`);
+                    console.log(`   🌐 ${data.ip}`);
+                    console.log('   ──────────────────────────────');
+                });
+                console.log('══════════════════════════════════════════════════');
+                console.log(`📊 إجمالي المستخدمين: ${userData.length}`);
+                console.log('══════════════════════════════════════════════════\n\n');
+            }
+            
+            // تحديث الإحصائيات المخفية
+            stats.textContent = `المستخدمون: ${userCount} | النظام نشط`;
+            
+            // إظهار الإحصائيات مؤقتاً عند التحميل
+            setTimeout(() => {
+                stats.style.opacity = '1';
+                setTimeout(() => {
+                    stats.style.opacity = '0';
+                }, 3000);
+            }, 1000);
+        });
+        
+        // إظهار الإحصائيات عند تمرير الماوس
+        stats.addEventListener('mouseenter', () => {
+            stats.style.opacity = '1';
+        });
+        
+        stats.addEventListener('mouseleave', () => {
+            stats.style.opacity = '0';
+        });
+        
+        // تأثيرات بصرية
+        document.querySelectorAll('input').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.style.transform = 'translateY(-2px)';
+            });
+            
+            input.addEventListener('blur', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+        
+        // تأثيرات إضافية عند التحميل
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                document.querySelector('.logo').style.transform = 'rotate(360deg)';
+                setTimeout(() => {
+                    document.querySelector('.logo').style.transform = 'rotate(0deg)';
+                }, 500);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
